@@ -1,0 +1,6 @@
+build/
+*.class
+*.dex
+*.jks
+.DS_Store
+*~

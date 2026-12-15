@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Diario Markdown</string>
+    <string name="settings_title">Ajustes</string>
+    <string name="btn_today">Hoy</string>
+    <string name="btn_save">Guardar</string>
+    <string name="btn_discard">Descartar</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="btn_discard_changes">Descartar cambios</string>
+    <string name="btn_test_connection">Probar conexión</string>
+    <string name="btn_save_settings">Guardar ajustes</string>
+    <string name="btn_google_sign_in">Iniciar sesión con Google</string>
+    <string name="btn_google_sign_out">Cerrar sesión</string>
+    <string name="unsaved_indicator">• Sin guardar</string>
+    <string name="editor_hint">Escribe tu entrada del diario en formato Markdown...</string>
+    <string name="unsaved_dialog_title">Cambios sin guardar</string>
+    <string name="unsaved_dialog_message">Tienes cambios sin guardar. Si sales o cambias de día se perderán. ¿Deseas continuar?</string>
+    <string name="discard_dialog_title">Descartar cambios</string>
+    <string name="discard_dialog_message">¿Deseas descartar las modificaciones y restaurar el texto original?</string>
+    <string name="provider_title">Almacenamiento remoto</string>
+    <string name="provider_webdav">WebDAV (Nextcloud, OwnCloud, servidor propio)</string>
+    <string name="provider_gdrive">Google Drive (API v3 · drive.file)</string>
+    <string name="webdav_section_title">Configuración WebDAV</string>
+    <string name="gdrive_section_title">Configuración Google Drive</string>
+</resources>

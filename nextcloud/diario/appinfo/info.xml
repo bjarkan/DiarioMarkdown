@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
+    <id>diario</id>
+    <name>Diario</name>
+    <summary>Diario personal en Markdown organizado por fechas</summary>
+    <description><![CDATA[Aplicación de diario personal con calendario y editor Markdown que guarda tus entradas como archivos .md en tus carpetas de Nextcloud (/Diario/YYYY/mes/DD.md).]]></description>
+    <version>1.1.1</version>
+    <licence>agpl</licence>
+    <author>Usuario Nextcloud</author>
+    <namespace>Diario</namespace>
+    <category>organization</category>
+    <dependencies>
+        <nextcloud min-version="31" max-version="35"/>
+    </dependencies>
+    <navigations>
+        <navigation>
+            <name>Diario</name>
+            <route>diario.page.index</route>
+            <icon>app.svg</icon>
+            <order>10</order>
+        </navigation>
+    </navigations>
+</info>
